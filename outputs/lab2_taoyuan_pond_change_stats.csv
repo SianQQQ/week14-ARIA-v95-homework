@@ -1,0 +1,2 @@
+early_water_km2,lost_water_km2,new_water_km2,recent_water_km2,stable_water_km2,net_change_km2,known_ponds,mndwi_detected,detection_rate_pct,aoi_note
+43.86969430507772,3.4805266547456637,0.5070878487627815,40.896255499095226,40.3891676503325,-2.9734388059824965,223,199,89.23766816143498,area statistics use Taoyuan urbanization corridor BBOX; full BBOX retained for water-frequency map
