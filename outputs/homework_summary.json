@@ -1,7 +1,6 @@
 {
   "landsat_taroko_images": 882,
   "landsat_taoyuan_images": 2498,
-  "sentinel2_taroko_images": 250,
   "greening_km2": 1467.4756156515682,
   "browning_km2": 83.68636178808762,
   "stable_km2": 224.13064616925092,
@@ -26,10 +25,6 @@
   "strong_recovery_pct": 26.654655261207296,
   "partial_recovery_pct": 32.888480483233465,
   "non_recovery_pct": 40.456864255559246,
-  "landsat_damage_km2": 71.48216875021949,
-  "s2_damage_km2": 73.59488495357876,
-  "r2": 0.1745454397216723,
-  "s2_minus_landsat_km2": 2.1127162033592697,
   "aoi_note": "area statistics use Taoyuan urbanization corridor BBOX; full BBOX retained for water-frequency map",
   "ndvi_slope_per_year": 0.0027835174728901456,
   "ndvi_total_change_26yr": 0.07237145429514379
